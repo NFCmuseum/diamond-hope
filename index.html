@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The "Hope Diamond"</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: white;
+
+    /* ✨ Gradient background */
+    background: linear-gradient(-45deg, #020526, #1a1a2e, #4861a7, #0f3460);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+/* animated gradient */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+/* 🌟 Buttons upgrade */
+.lang-switch {
+    margin: 12px 0;
+}
+
+button {
+    padding: 10px 16px;
+    margin-right: 8px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.08);
+    color: white;
+
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+
+    transition: all 0.25s ease;
+}
+
+/* hover effect */
+button:hover {
+    transform: translateY(-2px);
+    background: rgba(74,144,226,0.4);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+/* active button */
+.active {
+    background: rgba(74,144,226,0.8);
+    border: 1px solid rgba(74,144,226,0.9);
+}
+
+.story {
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+.ar {
+    direction: rtl;
+    text-align: right;
+}
+.en {                                                                                                    
+    display: block;
+}
+
+.audio-box {
+    margin-top: 15px;
+}
+
+.bottom-images {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bottom-images img {
+    width: 50%;
+    border-radius: 12px;
+}
+
+/* En */
+.plaque {
+    margin-top: 20px;
+    padding: 25px 28px;
+
+    /* 🧊 Frosted glass effect */
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    /* 🪧 subtle engraved feel */
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 10px 30px rgba(0,0,0,0.4);
+
+    font-family: "Georgia", serif;
+    letter-spacing: 0.3px;
+}
+
+/* Title like engraved museum header */
+.plaque h2 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Subtitle */
+.plaque h4 {
+    margin-top: 6px;
+    font-weight: normal;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* Body text */
+.plaque p {
+    font-size: 15px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+
+
+
+/* Ar*/
+.plaque.ar {
+    direction: rtl;
+    text-align: right;
+    font-family: "Georgia", serif;
+}
+
+/* Slight spacing improvement for Arabic readability */
+.plaque.ar p {
+    line-height: 1.8;
+}
+
+
+.plaque.ar {
+    margin-top: 20px;
+    padding: 25px 28px;
+
+    /* 🧊 Frosted glass effect */
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    /* 🪧 subtle engraved feel */
+    box-shadow: 
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 10px 30px rgba(0,0,0,0.4);
+
+    font-family: "Georgia", serif;
+    letter-spacing: 0.3px;
+}
+
+/* Title like engraved museum header */
+.plaque h2.ar {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Subtitle */
+.plaque h4.ar{
+    margin-top: 6px;
+    font-weight: normal;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* Body text */
+.plaque p.ar  {
+    font-size: 15px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- TOP IMAGE -->
+    <img src="pictures/topdiamond.jpg" alt="topdiamond">
+
+    <!-- LANGUAGE SWITCH -->
+    <div class="lang-switch">
+        <button onclick="showLang('en')" class="active" id="btn-en">English</button>
+        <button onclick="showLang('ar')" id="btn-ar">العربية</button>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="story en" id="english">
+       <div class="plaque">
+    <h2>THE HOPE DIAMOND</h2>
+    <h4>Golconda region, India (originated) | Smithsonian Institution, displayment</h4>
+
+    <p>
+        A world-famous deep blue coloured diamond almost having a dark black-purple hue,
+        the Hope Diamond is highly renowned for its rare color and mysterious history, believed to have
+        a fate-worsening curse sorounding it and it's owner.
+    </p>
+
+    <p>
+        The diamond was originally mined in India, then passed through the hands of
+        European royalty and wealthy collectors, including King Louis XIV of France.
+        After being stolen during the French Revolution, it vanished for years before
+        resurfacing in various private collections and eventually becoming one of the
+        most studied gemstones in the world.
+    </p>
+
+    <p>
+        The diamond is also infamous for the legend of a “curse,” supposedly bringing misfortune,
+        financial ruin, and tragedy to several of its owners. Historians suggest these stories were
+        likely amplified to increase the stone’s mystery and fame.
+    </p>
+</div>
+
+        <div class="audio-box">
+            <audio controls>
+                <source src="voiceover/speech.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <!-- ARABIC -->
+    <div class="story ar" id="arabic" style="display: none;">
+       <div class="plaque ar">
+    <h2>ألماسة الأمل</h2>
+    <h4>منطقة غولكوندا، الهند (الأصل) | مؤسسة سميثسونيان،العرض</h4>
+
+    <p>
+        تُعد ألماسة الأمل واحدة من أشهر وأندر الألماسات الزرقاء في العالم،
+        وتتميز بلونها الأزرق العميق الذي قد يميل أحيانًا إلى درجات أرجوانية داكنة تحت الإضاءة المختلفة.
+    </p>
+
+    <p>
+        يُعتقد أنها استُخرجت أولًا من الهند، ثم انتقلت عبر أيدي الملوك والنبلاء الأوروبيين،
+        بما في ذلك الملك لويس الرابع عشر ملك فرنسا. وبعد سرقتها خلال الثورة الفرنسية،
+        اختفت لسنوات قبل أن تعود للظهور في مجموعات خاصة مختلفة،
+        إلى أن استقرت في النهاية ضمن أشهر المعروضات في معهد سميثسونيان.
+    </p>
+
+    <p>
+        ارتبطت الألماسة بأسطورة “اللعنة”، حيث يُقال إنها تجلب الحظ السيئ والمآسي المالية
+        والمصائب لمن يملكها. ومع ذلك، يرى المؤرخون أن هذه القصص ربما تم تضخيمها
+        لزيادة غموض الألماسة وقيمتها الأسطورية.
+    </p>
+</div>
+
+        <div class="audio-box">
+            <audio controls>
+                <source src="voiceover/speech_ar.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <!-- BOTTOM IMAGES -->
+    <div class="bottom-images">
+        <img src="pictures/hopediamondclose.jpg" alt="hopediamondclose">
+        <img src="pictures/hopediamond.jpg" alt="hopediamond">
+    </div>
+
+</div>
+
+<script>
+function showLang(lang) {
+    const en = document.getElementById("english");
+    const ar = document.getElementById("arabic");
+
+    if (!en || !ar) return;
+
+    if (lang === "en") {
+        en.style.display = "block";
+        ar.style.display = "none";
+    } else {
+        en.style.display = "none";
+        ar.style.display = "block";
+    }
+
+    document.getElementById("btn-en").classList.toggle("active", lang === "en");
+    document.getElementById("btn-ar").classList.toggle("active", lang === "ar");
+}
+</script>
+
+</body>
+</html>
